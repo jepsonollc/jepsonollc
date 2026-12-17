@@ -1,16 +1,40 @@
-## Hi there 👋
+# Jepsonollc — Luxury Yacht Sales
 
-<!--
-**jepsonollc/jepsonollc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Us
 
-Here are some ideas to get you started:
+Jepsonollc is a yacht sales and marine lifestyle brand focused on luxury vessels, recreational boating, contemporary design, and nautical elegance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Our vision is to present distinctive yachting options that complement individual lifestyles and inspire memorable experiences on the water.
+
+## Yacht Categories
+
+- Luxury Motor Yachts
+- Sailing Yachts
+- Sport Yachts
+- Catamarans
+- Superyachts
+- Recreational Boats
+
+## Our Mission
+
+To bring together premium yachting concepts focused on elegance, comfort, functionality, and individual preferences.
+
+## Our Values
+
+- Professionalism
+- Quality and attention to detail
+- Transparency
+- Innovation and elegance
+- Customer satisfaction
+
+## Website
+
+https://jepsonollc.github.io
+
+## About This Repository
+
+This repository contains the website project for Jepsonollc, developed to showcase its brand identity and yacht collection.
+
+---
+
+© 2026 Jepsonollc. All rights reserved.
